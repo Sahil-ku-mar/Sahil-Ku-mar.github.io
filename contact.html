@@ -79,7 +79,7 @@
 
       nav ul {
         flex-direction: column;
-        background: #000000;
+        background: #1a1a1a;
         position: absolute;
         top: 52px;
         right: 20px;
@@ -251,23 +251,23 @@
     </div>
 
    
-   <form id="email-form" action="https://api.web3forms.com/submit" method="POST">
-  <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
-  <input type="hidden" name="subject" value="New message from portfolio">
+    <form data-aos="zoom-in" action="mailto:1903041037sahil@gmail.com" method="POST" enctype="text/plain">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="Name" placeholder="Your Name" required>
 
-  <label for="name">Name:</label>
-  <input type="text" id="name" name="name" placeholder="Your Name" required>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="Email" placeholder="Your Email" required>
 
-  <label for="email">Email:</label>
-  <input type="email" id="email" name="email" placeholder="Your Email" required>
+      <label for="subject">Subject:</label>
+      <input type="text" id="subject" name="Subject" placeholder="Subject" required>
 
-  <label for="message">Message:</label>
-  <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+      <label for="message">Message:</label>
+      <textarea id="message" name="Message" rows="6" placeholder="Your Message" required></textarea>
 
-  <div class="button-wrapper">
-    <button type="submit">Send Message</button>
-  </div>
-</form>
+      <div class="button-wrapper">
+        <button type="submit">Send Message</button>
+      </div>
+    </form>
 
    
     <div class="social-links" data-aos="fade-up" data-aos-delay="300">
